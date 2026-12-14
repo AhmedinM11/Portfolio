@@ -118,3 +118,86 @@ h2 + p {
 legend ~ label {
   font-weight: 600;
 }
+
+/* ---------- Forms ---------- */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  border: 2px solid #1a5296;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+abbr[title] {
+  cursor: help;
+  text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---------- Link icons & pseudo-elements ---------- */
+a[href^="https"]::after {
+  content: " ↗"; /* leaves this site */
+}
+
+a[href^="mailto"]::before {
+  content: "✉ ";
+}
+
+a[href^="tel"]::before {
+  content: "☎ ";
+}
+
+a[download]::before {
+  content: "⬇ ";
+}
+
+main a[href$=".html"]::after,
+footer a[href$=".html"]::after {
+  content: " →";
+}
+
+h2::before {
+  content: "// ";
+  color: hsl(32, 92%, 52%); /* accent orange */
+}
+
+h2 + p::first-line {
+  font-weight: 600;
+}
+
+/* ---------- Link states ---------- */
+a:link    { color: #1a5296; }                 /* not visited yet */
+a:visited { color: #6b3fa0; }                 /* already visited */
+a:hover   { color: hsl(32, 92%, 44%); text-decoration: underline; }
+a:active  { color: #b91c1c; }                 /* while the mouse button is down */
+
+/* ---------- Interactive & positional pseudo-classes ---------- */
+.btn:hover {
+  background-color: #133d70; /* darker blue */
+}
+
+.btn-secondary:hover {
+  background-color: #334155;
+}
+
+.card:hover {
+  background-color: #eef4fc;
+}
+
+/* first step of every ordered list */
+ol li:first-child {
+  font-weight: 600;
+}
+
+/* striped table rows */
+tbody tr:nth-child(even) {
+  background-color: #edf2f8;
+}
