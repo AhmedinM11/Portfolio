@@ -2,8 +2,68 @@
    Portfolio stylesheet — Ahmedin Muhamed
    ========================================== */
 
+/* Palette
+   Primary  #1a5296              (deep cobalt blue)
+   Dark     #1e293b              (slate navy text)
+   Accent   hsl(32, 92%, 52%)    (warm orange)
+   Light    #f5f7fb              (page background)
+*/
+
 /* ---------- Base ---------- */
+html {
+  font-size: 16px; /* 1rem = 16px everywhere */
+}
+
 body {
-  background-color: #f4f6f9;
-  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #1e293b; /* hex */
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6; /* 1.6 × the font size: easier to read */
+}
+
+h1 {
+  color: #1a5296; /* hex */
+}
+
+h2 {
+  color: rgb(26, 82, 150); /* the same blue in RGB */
+}
+
+h3 {
+  color: hsl(213, 70%, 35%); /* the same blue in HSL */
+}
+
+mark {
+  background-color: rgba(245, 140, 20, 0.3); /* see-through orange */
+}
+
+h1 { font-size: 2.5rem; } /* 40px */
+h2 { font-size: 1.8rem; } /* about 29px */
+h3 { font-size: 1.2rem; } /* about 19px */
+
+h1 {
+  text-align: center;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+a {
+  color: #1a5296;
+  text-decoration: none; /* removes the underline */
+}
+
+blockquote {
+  font-size: 1.2em; /* 1.2 × the size of its parent */
+  font-style: italic;
+}
+
+code, pre {
+  font-family: 'Courier New', monospace;
 }
